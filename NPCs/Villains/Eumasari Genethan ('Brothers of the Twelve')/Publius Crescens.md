@@ -21,3 +21,6 @@ Family
 
 Vorel -> Vorelius 
 Travers -> Traverius
+Sendali -> Sendali
+Lorey -> Laura
+Cyralie -> Cyralia
